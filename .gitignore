@@ -1,0 +1,5 @@
+.venv
+qat.py
+*.csv
+wandb
+logs
